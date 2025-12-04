@@ -1,0 +1,15 @@
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\bin\Debug\net9.0\FunctionAssigmentV1.exe
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\bin\Debug\net9.0\FunctionAssigmentV1.deps.json
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\bin\Debug\net9.0\FunctionAssigmentV1.runtimeconfig.json
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\bin\Debug\net9.0\FunctionAssigmentV1.dll
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\bin\Debug\net9.0\FunctionAssigmentV1.pdb
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\obj\Debug\net9.0\FunctionAssigmentV1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\obj\Debug\net9.0\FunctionAssigmentV1.AssemblyInfoInputs.cache
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\obj\Debug\net9.0\FunctionAssigmentV1.AssemblyInfo.cs
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\obj\Debug\net9.0\FunctionAssigmentV1.csproj.CoreCompileInputs.cache
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\obj\Debug\net9.0\FunctionAssigmentV1.sourcelink.json
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\obj\Debug\net9.0\FunctionAssigmentV1.dll
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\obj\Debug\net9.0\refint\FunctionAssigmentV1.dll
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\obj\Debug\net9.0\FunctionAssigmentV1.pdb
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\obj\Debug\net9.0\FunctionAssigmentV1.genruntimeconfig.cache
+C:\Users\HAMZA JATT\source\repos\functions-Hamza-Iftikhar-jutt\FunctionAssigmentV1\obj\Debug\net9.0\ref\FunctionAssigmentV1.dll
